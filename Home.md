@@ -1,112 +1,127 @@
-# 🤖 AI & Machine Learning Club – Oriental College of Technology
+# 🤖 AI & Machine Learning Club  
+### Oriental College of Technology, Bhopal
 
-Welcome to the official **AI & Machine Learning Club Wiki**.
-
-This wiki serves as the **knowledge hub, documentation center, and project space** for the AI & ML Club at **Oriental College of Technology, Bhopal**.
-
-Our goal is to build a community of students passionate about **Artificial Intelligence, Machine Learning, Data Science, and emerging technologies**.
-
----
-
-# 🚀 About the Club
-
-The **AI & Machine Learning Club (AIML Club)** is a student-led community focused on learning, research, and development in modern AI technologies.
-
-The club provides a platform where students can:
-
-- Learn AI and Machine Learning
-- Build real-world projects
-- Participate in hackathons
-- Attend workshops and tech talks
-- Collaborate on open-source projects
+![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-blue)
+![ML](https://img.shields.io/badge/Domain-Machine%20Learning-green)
+![Club](https://img.shields.io/badge/Community-Student%20Tech%20Club-orange)
+![Open Source](https://img.shields.io/badge/Open%20Source-Welcome-red)
 
 ---
 
-# 🎯 Club Objectives
+## 🚀 Welcome
 
-• Promote AI & ML learning among students  
-• Encourage innovation and research  
-• Build real-world AI projects  
-• Organize workshops, hackathons, and competitions  
-• Prepare students for careers in AI and Data Science  
+Welcome to the **official documentation hub** of the  
+**AI & Machine Learning Club (AIML Club)** at **Oriental College of Technology**.
 
----
+This wiki is the **central knowledge base** for:
 
-# 📚 Wiki Sections
-
-This wiki contains the following sections:
-
-## 🧠 Learning Resources
-Guides, tutorials, and roadmaps for learning AI and Machine Learning.
-
-## 🛠 Projects
-Student projects developed by the AI & ML Club members.
-
-## 🎤 Events
-Documentation of workshops, hackathons, and club activities.
-
-## 📑 Research
-Research papers, summaries, and AI advancements discussed by the club.
-
-## 👥 Members
-Information about the core team and contributors.
+- AI learning resources
+- Student projects
+- Club events
+- Research discussions
+- Community collaboration
 
 ---
 
-# 👥 Core Leadership
+# 📚 Quick Navigation
 
-**President**  
-Vishal Kumar
-
-**Vice President**  
-Umesh Patel
-
-**Tech Lead**  
-Kinshuk Verma
-
-**Event Heads**  
-Aarchi Sharma  
-Parul Ajit  
-Gourav Jain  
+| Section | Description |
+|------|-------------|
+| 🧠 Learning Resources | AI and ML tutorials for beginners to advanced |
+| 🛠 Projects | Student AI projects and open-source work |
+| 🎤 Events | Hackathons, workshops, competitions |
+| 📑 Research | Research papers and AI innovations |
+| 👥 Members | Core team and contributors |
 
 ---
 
-# 🛠 Technologies We Work With
+# 🎯 Our Mission
 
-- Python
-- TensorFlow
-- PyTorch
-- Scikit-learn
-- OpenCV
-- Pandas
-- NumPy
+Our mission is to build a strong **AI learning ecosystem** inside the college.
+
+We focus on:
+
+- Practical AI development
+- Open-source collaboration
+- Research exploration
+- Technical skill development
+- Industry readiness
+
+---
+
+# 🧠 Technologies We Explore
+
+| Domain | Technologies |
+|------|-------------|
+| Machine Learning | Scikit-learn, XGBoost |
+| Deep Learning | TensorFlow, PyTorch |
+| Data Science | Pandas, NumPy |
+| Computer Vision | OpenCV |
+| NLP | Transformers, NLTK |
+
+---
+
+# 👥 Club Leadership
+
+| Role | Name |
+|-----|------|
+| President | Vishal Kumar |
+| Vice President | Umesh Patel |
+| Tech Lead | Kinshuk Verma |
+| Event Heads | Aarchi Sharma |
+|  | Parul Ajit |
+|  | Gourav Jain |
+
+---
+
+# 🛠 What We Do
+
+### Workshops
+Hands-on sessions on AI tools and frameworks.
+
+### Hackathons
+Competitive coding and AI innovation challenges.
+
+### Projects
+Students collaborate to build real-world AI solutions.
+
+### Research
+Discussion and implementation of cutting-edge AI research.
 
 ---
 
 # 🤝 Contributing
 
-Students can contribute to this repository by:
+Students are welcome to contribute to the club repository.
 
-- Adding AI learning resources
-- Sharing projects
+You can contribute by:
+
+- Adding learning resources
+- Submitting AI projects
 - Improving documentation
-- Writing research summaries
+- Sharing research summaries
 
-If you want to contribute:
+### Contribution Steps
 
 1. Fork the repository  
 2. Create a new branch  
-3. Make your changes  
+3. Add your work  
 4. Submit a Pull Request  
 
 ---
 
 # 📍 Location
 
-Oriental College of Technology  
+**Oriental College of Technology**  
 Bhopal, Madhya Pradesh  
 India
 
 ---
 
-💡 *"Building the future with Artificial Intelligence."*
+# 🌟 AI Quote
+
+> *“Artificial Intelligence is not just the future — it is the present we are building.”*
+
+---
+
+⭐ *AI & ML Club — Building intelligent systems for the future.*
