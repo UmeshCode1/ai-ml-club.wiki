@@ -4,7 +4,7 @@ Official wiki for the AI & Machine Learning Club at Oriental College of Technolo
 
 ## Official Links
 
-- Club website: https://aimlclub.tech
+- Club website: https://aimlclub.tech , aimlcluboct.in
 - Club GitHub organization: https://github.com/AIMLCLUBOCT
 - Club repository: https://github.com/UmeshCode1/ai-ml-club
 
