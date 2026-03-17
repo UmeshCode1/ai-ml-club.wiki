@@ -1,6 +1,16 @@
 # AI & Machine Learning Club - Roles and Responsibilities
 
+> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+---
+
 This page defines ownership, expected outcomes, and collaboration responsibilities for core members and functional teams.
+
+## Quick Orientation
+
+- Need policy rules: [[Core Member MOU]]
+- Need people mapped to roles: [[Core Team]]
+- Need team responsibilities: use Functional Teams below
 
 ## Jump to Section
 
@@ -112,3 +122,9 @@ Every core member is expected to:
 - Avoid interfering in responsibilities not assigned to you unless requested.
 
 For formal policy and violation handling, refer to [[Core Member MOU]].
+
+## Practical Usage
+
+- Before events: use Event, Discipline, and Stage sections as execution checklist.
+- During events: leadership coordinates blockers and escalation paths.
+- After events: technical and media teams close documentation and publication loops.

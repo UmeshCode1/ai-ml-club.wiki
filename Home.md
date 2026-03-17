@@ -1,6 +1,16 @@
 # AI & Machine Learning Club Wiki
 
+> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+---
+
 Official knowledge base for the AI & Machine Learning Club, Oriental College of Technology, Bhopal.
+
+## Quick Actions
+
+- Need team roster: [[Core Team]]
+- Need role ownership: [[Roles and Responsibilities]]
+- Need policy and commitments: [[Core Member MOU]]
 
 ## Start Here
 
@@ -10,12 +20,18 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 
 ## Who Should Read What
 
-| If you are... | Read this first | Then read |
-|---|---|---|
-| New core member | [[Core Member MOU]] | [[Roles and Responsibilities]] |
-| Team lead | [[Roles and Responsibilities]] | [[Core Team]] |
-| Faculty reviewer | [[Core Team]] | [[Core Member MOU]] |
-| Contributor/volunteer | [[Roles and Responsibilities]] | [[Core Team]] |
+- New core member
+	Read first: [[Core Member MOU]]
+	Then read: [[Roles and Responsibilities]]
+- Team lead
+	Read first: [[Roles and Responsibilities]]
+	Then read: [[Core Team]]
+- Faculty reviewer
+	Read first: [[Core Team]]
+	Then read: [[Core Member MOU]]
+- Contributor/volunteer
+	Read first: [[Roles and Responsibilities]]
+	Then read: [[Core Team]]
 
 ## Documentation Map
 
@@ -52,3 +68,8 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 
 - Last major update: 2025-26 governance and team structure
 - Maintained by: AI & Machine Learning Club core leadership
+
+## Display Tips
+
+- For fastest navigation, use the wiki sidebar sections.
+- On mobile, prefer section links and short summaries before opening full team pages.

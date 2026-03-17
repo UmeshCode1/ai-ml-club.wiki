@@ -1,9 +1,19 @@
 # Core Member Memorandum of Understanding (MOU)
 
+> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+---
+
 AI & Machine Learning Club, Oriental College of Technology, Bhopal  
 Effective Date: 30/12/2025
 
 This MOU is entered into between the AI & Machine Learning Club (the Club) and its core members.
+
+## How to Use This Document
+
+- Read Sections 3, 4, and 5 before accepting a core role.
+- Use Section 5 as the live conduct and compliance checklist.
+- Use Sections 6 and 9 for reporting lines and authority context.
 
 ## At a Glance
 
@@ -89,3 +99,10 @@ For AI & Machine Learning Club, Oriental College of Technology:
 Core team roster and active role mapping: [[Core Team]]
 
 By signing, members confirm that they have read, understood, and agreed to this MOU.
+
+## Sign-off Checklist
+
+- I understand minimum attendance and communication expectations.
+- I understand what behavior is considered a violation.
+- I understand escalation and warning stages.
+- I agree to protect internal club information.

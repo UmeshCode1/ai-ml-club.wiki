@@ -1,20 +1,24 @@
 # AI & ML Club Wiki
 
+> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+---
+
 ## Start
 
-- [[Home]]
+- [[Home]] - overview and quick start
 
 ## People
 
-- [[Core Team]]
+- [[Core Team]] - official roster
 
 ## Operations
 
-- [[Roles and Responsibilities]]
+- [[Roles and Responsibilities]] - ownership model
 
 ## Governance
 
-- [[Core Member MOU]]
+- [[Core Member MOU]] - commitments and policy
 
 ## External
 
