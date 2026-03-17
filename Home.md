@@ -19,6 +19,7 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 - Need website audit notes: [[Website Analysis and Wiki Roadmap]]
 - Need event history: [[Event Timeline and Archive]]
 - Need update process: [[Wiki Update Protocol]]
+- Need logos and image rules: [[Brand Assets and Image Guide]]
 
 ## Start Here
 
@@ -29,6 +30,7 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 - [[Website Analysis and Wiki Roadmap]]: what exists on site and what to document
 - [[Event Timeline and Archive]]: major events and archive links
 - [[Wiki Update Protocol]]: cadence and checklist for continuous updates
+- [[Brand Assets and Image Guide]]: official logos and image usage rules
 
 ## Who Should Read What
 
@@ -112,12 +114,3 @@ For detailed breakdown and documentation roadmap, see [[Website Analysis and Wik
 
 - For fastest navigation, use the wiki sidebar sections.
 - On mobile, prefer section links and short summaries before opening full team pages.
-
----
-
-### Footer
-
-[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]] | [[Event Timeline and Archive]]
-
-Website: https://aimlclub.tech  
-GitHub Organization: https://github.com/AIMLCLUBOCT

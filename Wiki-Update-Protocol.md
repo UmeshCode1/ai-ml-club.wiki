@@ -43,18 +43,10 @@ Update immediately if any of these happen:
 - Verify navigation links in [[Home]] and sidebar.
 - Verify contact and resource links still resolve.
 - Verify footer quick links remain consistent.
+- Verify image/logo references render correctly in [[Home]] and [[Brand Assets and Image Guide]].
 
 ## Update Log
 
 | Date | Update Type | Pages Updated | Updated By |
 |---|---|---|---|
 | 18 Mar 2026 | Initial protocol and automation-ready cadence | Home, Sidebar, Social Handles, Event Timeline | Core Documentation Team |
-
----
-
-### Footer
-
-[[Home]] | [[Social Handles and Official Channels]] | [[Event Timeline and Archive]] | [[Website Analysis and Wiki Roadmap]]
-
-Website: https://aimlclub.tech  
-GitHub Organization: https://github.com/AIMLCLUBOCT

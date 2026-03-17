@@ -10,6 +10,7 @@
 - [[Website Analysis and Wiki Roadmap]]
 - [[Event Timeline and Archive]]
 - [[Wiki Update Protocol]]
+- [[Brand Assets and Image Guide]]
 
 ## External
 
