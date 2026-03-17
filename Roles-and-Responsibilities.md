@@ -1,107 +1,114 @@
 # AI & Machine Learning Club - Roles and Responsibilities
 
-This page defines responsibilities for core members and functional teams.
+This page defines ownership, expected outcomes, and collaboration responsibilities for core members and functional teams.
 
-## Core Member Responsibilities
+## Jump to Section
 
-Each core member agrees to:
+- [Core Member Baseline](#core-member-baseline)
+- [Faculty Coordinator](#faculty-coordinator)
+- [Leadership Roles](#leadership-roles)
+- [Functional Teams](#functional-teams)
+- [Conduct Expectations](#conduct-expectations)
 
-- Actively participate in club activities, meetings, and events.
-- Fulfill duties associated with assigned role.
-- Contribute to planning and execution of initiatives.
-- Maintain a positive and collaborative attitude.
-- Uphold the reputation and values of the club and institution.
-- Follow all rules and regulations of the club and college.
-- Promote club objectives and support outreach and growth.
+## Core Member Baseline
 
-## Faculty Coordinator Responsibilities
+Every core member is expected to:
 
-- Act as a bridge between the club and college administration.
-- Support student projects, research, and publications.
-- Oversee core team operations and discipline.
-- Uphold professionalism and integrity in all activities.
-- Guide the discipline team through the discipline head.
+- Participate actively in meetings, events, and assigned activities.
+- Fulfill role-specific duties and timelines.
+- Contribute to planning, execution, and post-event review.
+- Maintain professional and collaborative behavior.
+- Uphold the reputation and values of the club and college.
+- Follow all institutional and club rules.
+- Support outreach, membership growth, and club visibility.
 
-## Leadership Responsibilities
+## Faculty Coordinator
+
+- Act as bridge between club operations and college administration.
+- Support student projects, research direction, and publication quality.
+- Oversee core team discipline, process maturity, and governance adherence.
+- Uphold professionalism and institutional alignment.
+- Guide discipline workflow through the discipline head.
+
+## Leadership Roles
 
 ### President - Vishal Kumar
 
-- Coordinate with HoD, Director, and faculty for approvals.
-- Represent the club at institutional and inter-collegiate levels.
-- Align club activities with departmental and institutional goals.
+- Coordinate approvals with HoD, Director, and faculty.
+- Represent the club at institutional and external forums.
+- Align annual activity plan with department and college goals.
 - Build collaborations and external partnerships.
-- Resolve conflicts and maintain team alignment.
-- Ensure technical execution support during events.
-- Submit event proposals.
-- Handle pre-event public relations and publishing.
+- Resolve escalations and maintain team alignment.
+- Ensure event proposals are submitted and approved on time.
+- Supervise pre-event communication and publishing readiness.
 
 ### Vice President - Umesh Patel
 
-- Assist the President in planning and decision making.
-- Drive technical initiatives and innovation planning.
-- Lead in the President's absence.
-- Coordinate inter-team collaboration.
-- Track calendar, deadlines, and execution.
-- Ensure smooth internal communication.
-- Support technical flow during events.
-- Handle post-event public relations and publishing.
+- Support strategic planning and decision execution.
+- Drive technical innovation and implementation quality.
+- Lead operations in the President's absence.
+- Synchronize timelines and inter-team dependencies.
+- Track progress, deadlines, and delivery quality.
+- Ensure smooth internal communication across teams.
+- Supervise post-event reporting and publication workflow.
 
 ### Media Team Relations Head - Prakhar Sahu
 
 - Report media and editor workflow status to leadership.
-- Coordinate with media and editors for graphics and content.
-- Ensure timely documentation, event reports, and feedback.
-- Escalate delays and non-responsiveness in media pipeline.
+- Coordinate with media and editor members on content pipeline.
+- Ensure timely event documentation, reports, and feedback output.
+- Escalate media delivery delays and blockers quickly.
 
-## Team-wise Responsibilities
+## Functional Teams
 
 ### Event and Operations Team
 
-- Plan and execute technical sessions, workshops, and competitions.
-- Manage logistics, materials, venue, and equipment.
-- Coordinate guest invitations and event-level communication.
-- Collaborate with media and technical teams for promotion and registration.
-- Ensure required presentation material is prepared.
-- Collect feedback and improvement suggestions.
+- Plan and execute sessions, workshops, competitions, and flagship events.
+- Manage logistics: venue, materials, permissions, and execution flow.
+- Coordinate guest communication and event announcements.
+- Work with technical and media teams for registration and promotion.
+- Ensure stage, presentation, and speaker readiness.
+- Collect post-event feedback and maintain improvement logs.
 
 ### Technical Team
 
 - Maintain technical quality and innovation standards.
-- Manage GitHub repositories and collaboration workflows.
-- Lead technical sessions and project execution.
-- Prepare and review technical documentation and content.
-- Guide members for AI/ML projects and hackathons.
-- Conduct periodic AI/ML quizzes (bi-weekly target).
+- Manage GitHub repositories and collaboration hygiene.
+- Lead project-based learning and technical session delivery.
+- Prepare and maintain technical documentation assets.
+- Mentor members for AI/ML projects, contests, and hackathons.
+- Run periodic AI/ML quizzes and practice challenges.
 
 ### Discipline Team
 
-- Maintain decorum and participation standards in all activities.
+- Maintain decorum and participation quality during all events.
 - Monitor punctuality and attendance where applicable.
-- Manage seating, movement, and audience flow during events.
-- Coordinate issue resolution with Vice President and faculty.
-- Assist members during technical sessions when needed.
-- Operate under faculty guidance with discipline head leadership.
+- Manage seating, movement, and on-ground audience flow.
+- Coordinate issue handling with Vice President and faculty.
+- Assist event teams with orderly session transitions.
+- Operate under faculty guidance and discipline head supervision.
 
 ### Anchors and Stage Management Team
 
-- Prepare scripts, introductions, and stage transitions.
-- Coordinate with discipline and event teams for event flow.
-- Manage announcements, engagement, and stage time.
-- Support content writing and communication support tasks.
-- Assist media/editor teams in posting educational updates.
+- Prepare scripts, announcements, and stage transitions.
+- Coordinate with event and discipline teams for live flow control.
+- Manage audience engagement and timing on stage.
+- Support communication drafting for event announcements.
+- Assist educational content publishing where required.
 
 ### Media and Editor Team
 
 - Cover events through photography, videography, and reels.
-- Support social media publishing across platforms.
-- Maintain publication quality, consistency, and tone.
-- Edit reports, posts, and communication drafts.
-- Create promotional posters, videos, and story assets.
-- Coordinate with PR lead for timely campaign execution.
+- Publish social media assets with consistent quality and tone.
+- Edit reports, captions, and communication drafts.
+- Produce promotional posters, videos, and story creatives.
+- Coordinate campaign publishing timelines with PR lead.
 
 ## Conduct Expectations
 
-- Respect every member and faculty representative.
-- Communicate proactively and avoid ghosting.
-- Focus on solutions and collaborative outcomes.
+- Respect all members, faculty, and stakeholders.
+- Communicate proactively and avoid unresponsiveness.
+- Focus on solution-driven collaboration.
 - Avoid interfering in responsibilities not assigned to you unless requested.
+
+For formal policy and violation handling, refer to [[Core Member MOU]].

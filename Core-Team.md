@@ -1,8 +1,27 @@
-# AI & Machine Learning Club - Core Team and Members
+# AI & Machine Learning Club - Core Team (2025-26)
 
 Oriental College of Technology, Bhopal
 
-Total listed members: 43
+This page lists the official faculty and student core members for the active session.
+
+## Quick Stats
+
+| Category | Count |
+|---|---:|
+| Faculty coordination | 1 |
+| Student leadership | 2 |
+| Functional teams + media wing | 40 |
+| Total listed members | 43 |
+
+## Jump to Section
+
+- [Faculty Coordination](#faculty-coordination)
+- [Core Student Leadership](#core-student-leadership)
+- [Event and Operations Team](#event-and-operations-team-10)
+- [Discipline Team](#discipline-team-4)
+- [Technical Team](#technical-team-5)
+- [Anchors and Stage Management Team](#anchors-and-stage-management-team-8)
+- [Media Division - PHOTOPIA](#media-division---photopia)
 
 ## Faculty Coordination
 
@@ -66,7 +85,7 @@ Total listed members: 43
 
 ## Media Division - PHOTOPIA
 
-Official media wing of AI and Machine Learning Club
+Official media wing of the AI & Machine Learning Club.
 
 ### Public Relations and Media Associates (4)
 

@@ -1,85 +1,91 @@
-# Memorandum of Understanding (MOU)
+# Core Member Memorandum of Understanding (MOU)
 
-## Core Members - AI & Machine Learning Club
+AI & Machine Learning Club, Oriental College of Technology, Bhopal  
+Effective Date: 30/12/2025
 
-Oriental College of Technology, Bhopal
+This MOU is entered into between the AI & Machine Learning Club (the Club) and its core members.
 
-Date: 30/12/2025
+## At a Glance
 
-This Memorandum of Understanding (MOU) is entered into between the AI & Machine Learning Club, Oriental College of Technology, Bhopal (the Club), and the undersigned core members.
+| Topic | Summary |
+|---|---|
+| Scope | Defines responsibilities, conduct, and accountability for core members |
+| Duration | Effective from signing date to end of academic year or end of association |
+| Minimum participation | 80% attendance target in official activities |
+| Violation model | Verbal warning -> Written warning -> Role action/removal |
+| Formal roster | Maintained on [[Core Team]] |
 
-## Preamble
+## 1. Preamble
 
-The AI & Machine Learning Club is established to foster learning, innovation, and collaboration in Artificial Intelligence and Machine Learning among students of Oriental College of Technology, Bhopal. Core members are integral to the functioning and growth of the club.
+The AI & Machine Learning Club exists to foster learning, innovation, and collaboration in AI/ML. Core members are responsible for sustaining this vision through disciplined, high-quality execution.
 
-## Purpose
+## 2. Purpose
 
-This MOU outlines the roles, responsibilities, and expectations of core members. It serves as a mutual understanding to ensure effective teamwork and achievement of club objectives.
+This document establishes mutual expectations to ensure clear ownership, team coordination, and professional conduct.
 
-## Terms of Engagement
+## 3. Term and Association
 
-- Effective from date of signing until end of academic year or end of member association.
-- A core member may resign by providing written notice to the Faculty Coordinator.
-- The club may terminate association for unsatisfactory performance, conduct issues, or violation of terms.
-- Members must avoid interfering with responsibilities assigned to others.
-- Discipline team reports directly to Faculty, President, and Vice President.
-- A faculty member from OGI group will remain available during events.
+- This agreement is effective from the date of signing.
+- Validity continues until the end of the academic year or end of member association.
+- A core member may resign by written notice to the Faculty Coordinator.
+- The Club may terminate association for repeated non-performance, conduct violations, or policy breach.
 
-## Core Member Commitments
+## 4. Core Member Commitments
 
 Each core member agrees to:
 
-- Participate actively in meetings, events, and club activities.
-- Fulfill role-specific duties and assigned deliverables.
-- Contribute to planning and execution of initiatives.
-- Maintain a collaborative and respectful working culture.
-- Uphold the values and reputation of the club and institution.
-- Follow all club and college rules and regulations.
-- Promote the club's mission and growth.
+- Participate actively in meetings, events, and assigned tasks.
+- Fulfill role-specific duties and deadlines.
+- Contribute to planning, execution, and review cycles.
+- Maintain a respectful and collaborative working environment.
+- Uphold institutional values and the Club's public reputation.
+- Follow all club and college regulations.
 
-## Club Rules and Code of Conduct
+## 5. Operational Rules
 
-### Mandatory
+### 5.1 Mandatory
 
-- Maintain at least 80 percent attendance in meetings and events.
-- Submit leave or absence at least 24 hours before any event.
-- Meet task deadlines.
-- Treat members and faculty with dignity and respect.
-- Bring solution-oriented input.
-- Respect all teams and contributions.
-- Avoid repeated unresponsiveness.
-- Media and editor teams must ensure consistent delivery and deadlines.
+- Maintain at least 80% attendance in meetings and events.
+- Submit leave/absence requests at least 24 hours before the event.
+- Meet agreed timelines and quality expectations.
+- Communicate with faculty and team members respectfully.
+- Contribute with solution-oriented inputs.
+- Ensure reliable response behavior in official communication channels.
 
-### Not Allowed
+### 5.2 Not Allowed
 
-- Sharing internal data or content without authorization.
-- Creating conflict or damaging club reputation.
-- Dominating decision-making or ignoring collaborative process.
-- Interfering in other responsibilities unless explicitly requested.
+- Sharing internal club data/content without authorization.
+- Conduct that harms team trust or club reputation.
+- Dominating decision-making while bypassing team process.
+- Interfering in responsibilities assigned to others unless explicitly requested.
 
-### Violation Consequences
+### 5.3 Violation Consequences
 
-1. First warning: verbal.
-2. Second warning: official written message.
+1. First violation: verbal warning.
+2. Second violation: official written warning.
 3. Third violation: role reassignment or removal from core team.
 
-## Confidentiality
+## 6. Reporting and Team Governance
 
-Core members must maintain confidentiality of proprietary or sensitive information related to operations, projects, and internal discussions.
+- Discipline team reports directly to Faculty Coordinator, President, and Vice President.
+- Faculty representatives from OGI remain available during official events for oversight.
+- Team responsibilities are defined in [[Roles and Responsibilities]].
 
-## Governing Law
+## 7. Confidentiality
+
+All core members must protect sensitive information related to operations, planning, and internal communication.
+
+## 8. Governing Law
 
 This MOU is governed by the laws of India.
 
-## Faculty Signatories
+## 9. Signatories
 
 For AI & Machine Learning Club, Oriental College of Technology:
 
-- Dr. Rajesh Nigam, Head of Department (AIML), Contact: 9826090731
-- Prof. Shamaila Khan, Faculty Coordinator, Contact: 9685209355
+- Dr. Rajesh Nigam, Head of Department (AIML)
+- Prof. Shamaila Khan, Faculty Coordinator
 
-## Core Team Signatories
+Core team roster and active role mapping: [[Core Team]]
 
-The roster and role assignments are maintained on [[Core Team]].
-
-By signing, all core members acknowledge that they have read, understood, and agree to follow this MOU.
+By signing, members confirm that they have read, understood, and agreed to this MOU.
