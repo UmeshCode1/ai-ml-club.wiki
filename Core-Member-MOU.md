@@ -1,6 +1,6 @@
 # Core Member Memorandum of Understanding (MOU)
 
-> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
 
 ---
 
@@ -111,7 +111,7 @@ By signing, members confirm that they have read, understood, and agreed to this 
 
 ### Footer
 
-[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
 
 Website: https://aimlclub.tech  
 GitHub Organization: https://github.com/AIMLCLUBOCT

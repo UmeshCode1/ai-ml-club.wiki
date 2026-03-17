@@ -6,6 +6,8 @@
 - [[Core Team]]
 - [[Roles and Responsibilities]]
 - [[Core Member MOU]]
+- [[Social Handles and Official Channels]]
+- [[Website Analysis and Wiki Roadmap]]
 
 ## External
 

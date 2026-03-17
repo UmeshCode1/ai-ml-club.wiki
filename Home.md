@@ -4,7 +4,7 @@
 	<img src="https://raw.githubusercontent.com/UmeshCode1/ai-ml-club/main/public/aiml-club-logo-new.png" alt="AI & ML Club Logo" width="120" />
 </p>
 
-> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
 
 ---
 
@@ -15,12 +15,16 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 - Need team roster: [[Core Team]]
 - Need role ownership: [[Roles and Responsibilities]]
 - Need policy and commitments: [[Core Member MOU]]
+- Need official social links: [[Social Handles and Official Channels]]
+- Need website audit notes: [[Website Analysis and Wiki Roadmap]]
 
 ## Start Here
 
 - [[Core Team]]: official roster for 2025-26
 - [[Roles and Responsibilities]]: team-wise ownership and execution model
 - [[Core Member MOU]]: commitment, conduct, and governance terms
+- [[Social Handles and Official Channels]]: verified communication channels
+- [[Website Analysis and Wiki Roadmap]]: what exists on site and what to document
 
 ## Who Should Read What
 
@@ -68,6 +72,27 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 - GitHub organization: https://github.com/AIMLCLUBOCT
 - Project repository: https://github.com/UmeshCode1/ai-ml-club
 
+## Official Social Handles
+
+- LinkedIn: https://www.linkedin.com/company/aimlcluboct
+- GitHub: https://github.com/aimlcluboct
+- Instagram (Official): https://www.instagram.com/aimlcluboct
+- Instagram (Photopia): https://www.instagram.com/photopia_
+- Commudle: https://www.commudle.com/communities/ai-ml-club
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbAthv38V0tfulumuV1D
+- WhatsApp Group: https://chat.whatsapp.com/ITBTDOgerQVLnw9dq7jxN6
+- Social Link Hub: https://social.aimlclub.tech/
+
+## Website Analysis Highlights (aimlcluboct.in)
+
+- Core public pages discovered: Home, Team, Events, Contact, Resources, Updates, Suggestions, Constitution.
+- Contact surface includes mail, map location, and message form workflow.
+- Resource surface includes Notion, GitHub resource path, Media Drive, and WhatsApp channel path.
+- Footer ecosystem presents the primary social channels used for outreach.
+- Event archive includes timeline and discovery board patterns that can be mirrored in wiki docs.
+
+For detailed breakdown and documentation roadmap, see [[Website Analysis and Wiki Roadmap]].
+
 ## Update Notes
 
 - Last major update: 2025-26 governance and team structure
@@ -82,7 +107,7 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 
 ### Footer
 
-[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
 
 Website: https://aimlclub.tech  
 GitHub Organization: https://github.com/AIMLCLUBOCT

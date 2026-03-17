@@ -1,6 +1,6 @@
 # AI & Machine Learning Club - Roles and Responsibilities
 
-> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
 
 ---
 
@@ -133,7 +133,7 @@ For formal policy and violation handling, refer to [[Core Member MOU]].
 
 ### Footer
 
-[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
 
 Website: https://aimlclub.tech  
 GitHub Organization: https://github.com/AIMLCLUBOCT
