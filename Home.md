@@ -4,7 +4,7 @@
 	<img src="https://raw.githubusercontent.com/UmeshCode1/ai-ml-club/main/public/aiml-club-logo-new.png" alt="AI & ML Club Logo" width="120" />
 </p>
 
-> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]] | [[Event Timeline and Archive]]
 
 ---
 
@@ -17,6 +17,8 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 - Need policy and commitments: [[Core Member MOU]]
 - Need official social links: [[Social Handles and Official Channels]]
 - Need website audit notes: [[Website Analysis and Wiki Roadmap]]
+- Need event history: [[Event Timeline and Archive]]
+- Need update process: [[Wiki Update Protocol]]
 
 ## Start Here
 
@@ -25,6 +27,8 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 - [[Core Member MOU]]: commitment, conduct, and governance terms
 - [[Social Handles and Official Channels]]: verified communication channels
 - [[Website Analysis and Wiki Roadmap]]: what exists on site and what to document
+- [[Event Timeline and Archive]]: major events and archive links
+- [[Wiki Update Protocol]]: cadence and checklist for continuous updates
 
 ## Who Should Read What
 
@@ -93,6 +97,12 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 
 For detailed breakdown and documentation roadmap, see [[Website Analysis and Wiki Roadmap]].
 
+## Continuous Update System
+
+- Live event index: [[Event Timeline and Archive]]
+- Link and documentation upkeep process: [[Wiki Update Protocol]]
+- Social and communication source of truth: [[Social Handles and Official Channels]]
+
 ## Update Notes
 
 - Last major update: 2025-26 governance and team structure
@@ -107,7 +117,7 @@ For detailed breakdown and documentation roadmap, see [[Website Analysis and Wik
 
 ### Footer
 
-[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]]
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]] | [[Social Handles and Official Channels]] | [[Event Timeline and Archive]]
 
 Website: https://aimlclub.tech  
 GitHub Organization: https://github.com/AIMLCLUBOCT

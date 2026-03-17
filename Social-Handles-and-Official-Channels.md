@@ -42,6 +42,8 @@ This page documents the official social and communication channels published on 
 - Source of truth: aimlcluboct.in footer and resources sections.
 - Review cadence: once every month or whenever website footer changes.
 - Personal phone numbers are intentionally not listed in this wiki page.
+- Follow process and checklist in [[Wiki Update Protocol]].
+- Related event sync page: [[Event Timeline and Archive]].
 
 ---
 

@@ -16,11 +16,8 @@ Scope analyzed: https://aimlcluboct.in (Home, Team, Events, Contact, Resources) 
 
 ## Wiki Gaps Identified
 
-- No dedicated social handles directory page (added now).
-- No website-to-wiki coverage checklist (this page).
-- No event timeline summary page in wiki form.
-- No resource onboarding page for first-time members.
-- No contact protocol page for partnerships and external outreach.
+- Resource onboarding page for first-time members is still pending.
+- Contact protocol page for partnerships and external outreach is still pending.
 
 ## High-Priority Wiki Additions
 
@@ -46,8 +43,16 @@ Scope analyzed: https://aimlcluboct.in (Home, Team, Events, Contact, Resources) 
 ## What Was Added in This Update
 
 - [[Social Handles and Official Channels]] page with official links.
+- [[Event Timeline and Archive]] page with current event chronology.
+- [[Wiki Update Protocol]] page with monthly cadence and trigger-based updates.
 - Home page updates with social and website-analysis sections.
 - Sidebar entries for discoverability.
+
+## Continuous Updating Status
+
+- Update cadence defined: monthly plus event/role change triggers.
+- Checklist defined for links, timeline, and navigation consistency.
+- Baseline update log initiated in [[Wiki Update Protocol]].
 
 ---
 

@@ -8,6 +8,8 @@
 - [[Core Member MOU]]
 - [[Social Handles and Official Channels]]
 - [[Website Analysis and Wiki Roadmap]]
+- [[Event Timeline and Archive]]
+- [[Wiki Update Protocol]]
 
 ## External
 
