@@ -1,6 +1,6 @@
 # Core Member Memorandum of Understanding (MOU)
 
-> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
 
 ---
 
@@ -106,3 +106,12 @@ By signing, members confirm that they have read, understood, and agreed to this 
 - I understand what behavior is considered a violation.
 - I understand escalation and warning stages.
 - I agree to protect internal club information.
+
+---
+
+### Footer
+
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+Website: https://aimlclub.tech  
+GitHub Organization: https://github.com/AIMLCLUBOCT

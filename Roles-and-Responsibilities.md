@@ -1,6 +1,6 @@
 # AI & Machine Learning Club - Roles and Responsibilities
 
-> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
 
 ---
 
@@ -128,3 +128,12 @@ For formal policy and violation handling, refer to [[Core Member MOU]].
 - Before events: use Event, Discipline, and Stage sections as execution checklist.
 - During events: leadership coordinates blockers and escalation paths.
 - After events: technical and media teams close documentation and publication loops.
+
+---
+
+### Footer
+
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+Website: https://aimlclub.tech  
+GitHub Organization: https://github.com/AIMLCLUBOCT

@@ -1,6 +1,6 @@
 # AI & Machine Learning Club - Core Team (2025-26)
 
-> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
 
 ---
 
@@ -159,3 +159,12 @@ Official media wing of the AI & Machine Learning Club.
 ## Data Use Note
 
 - Contact numbers are intentionally omitted from this public roster.
+
+---
+
+### Footer
+
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+Website: https://aimlclub.tech  
+GitHub Organization: https://github.com/AIMLCLUBOCT

@@ -1,6 +1,10 @@
 # AI & Machine Learning Club Wiki
 
-> AI & ML Club Wiki Navigation: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+<p align="center">
+	<img src="https://raw.githubusercontent.com/UmeshCode1/ai-ml-club/main/public/aiml-club-logo-new.png" alt="AI & ML Club Logo" width="120" />
+</p>
+
+> Quick Nav: [[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
 
 ---
 
@@ -73,3 +77,12 @@ Official knowledge base for the AI & Machine Learning Club, Oriental College of 
 
 - For fastest navigation, use the wiki sidebar sections.
 - On mobile, prefer section links and short summaries before opening full team pages.
+
+---
+
+### Footer
+
+[[Home]] | [[Core Team]] | [[Roles and Responsibilities]] | [[Core Member MOU]]
+
+Website: https://aimlclub.tech  
+GitHub Organization: https://github.com/AIMLCLUBOCT
